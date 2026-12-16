@@ -1,0 +1,17 @@
+node_modules/
+dist/
+runtime/
+HIO4 Studio/data/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.log
+*.zip
+*.xlsx
+*.xlsm
+.env*
+.vscode/
+.DS_Store
+Thumbs.db
+
+audit44.cjs

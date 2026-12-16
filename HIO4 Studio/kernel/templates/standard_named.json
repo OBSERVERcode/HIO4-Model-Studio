@@ -1,0 +1,29 @@
+{
+  "tank": {
+    "stem": "T3230_GEO_USA_MT_M4A3_Sherman",
+    "equipment": "T3230_GEO_USA_MT_M4A3_Sherman_equipment = {\n    archetype = medium_tank_chassis\n    parent = medium_tank_chassis_0\n    module_slots = inherit\n    visual_level = 3230\n    variant_name = T3230_GEO_USA_MT_M4A3_Sherman_variant_name\n    derived_variant_name = T3230_GEO_USA_MT_M4A3_Sherman_variant_name\n    active = no\n    year = 1945\n    priority = -1\n    is_buildable = no\n    is_convertable = no\n    can_be_produced = { always = no }\n  }",
+    "effect": "create_equipment_variant = { name = \"\" type = T3230_GEO_USA_MT_M4A3_Sherman_equipment allow_without_tech = yes model = \"T3230_GEO_USA_MT_M4A3_Sherman_entity\" obsolete = no modules = { main_armament_slot = tank_medium_cannon turret_type_slot = tank_medium_one_man_tank_turret suspension_type_slot = tank_bogie_suspension armor_type_slot = tank_riveted_armor engine_type_slot = tank_gasoline_engine } }",
+    "sprite": "medium_armor"
+  },
+  "infantry": {
+    "stem": "GEO_I3011_USA_I_INF_modern_infantry",
+    "equipment": "GEO_I3011_USA_I_INF_modern_infantry_equipment = {\n    archetype = infantry_equipment\n    parent = infantry_equipment_3\n    visual_level = 3011\n    variant_name = GEO_I3011_USA_I_INF_modern_infantry_variant_name\n    derived_variant_name = GEO_I3011_USA_I_INF_modern_infantry_variant_name\n    active = no\n    year = 1945\n    priority = -1\n    is_buildable = no\n    is_convertable = no\n    can_be_produced = { always = no }\n  }",
+    "effect": "create_equipment_variant = { name = \"\" type = GEO_I3011_USA_I_INF_modern_infantry_equipment allow_without_tech = yes model = \"GEO_I3011_USA_I_INF_modern_infantry_entity\" obsolete = no }",
+    "sprite": "infantry"
+  },
+  "event_wrapper": "country_event = { id = geousasherman.1 hidden = yes is_triggered_only = yes immediate = {\n if = { limit = { is_ai = no original_tag = USA NOT = { has_country_flag = geousasherman_home_added } }\n    \n    create_equipment_variant = { name = \"\" type = T3230_GEO_USA_MT_M4A3_Sherman_equipment allow_without_tech = yes model = \"T3230_GEO_USA_MT_M4A3_Sherman_entity\" obsolete = no modules = { main_armament_slot = tank_medium_cannon turret_type_slot = tank_medium_one_man_tank_turret suspension_type_slot = tank_bogie_suspension armor_type_slot = tank_riveted_armor engine_type_slot = tank_gasoline_engine } }\n set_country_flag = geousasherman_home_added\n }\n} }",
+  "wrapper_effect": "create_equipment_variant = { name = \"\" type = T3230_GEO_USA_MT_M4A3_Sherman_equipment allow_without_tech = yes model = \"T3230_GEO_USA_MT_M4A3_Sherman_entity\" obsolete = no modules = { main_armament_slot = tank_medium_cannon turret_type_slot = tank_medium_one_man_tank_turret suspension_type_slot = tank_bogie_suspension armor_type_slot = tank_riveted_armor engine_type_slot = tank_gasoline_engine } }",
+  "install": "@echo off\nchcp 65001 >nul\nsetlocal EnableExtensions DisableDelayedExpansion\nfor /f \"usebackq delims=\" %%I in (`powershell -NoProfile -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new();[Environment]::GetFolderPath('MyDocuments')\"`) do set \"DOCS=%%I\"\nif not defined DOCS exit /b 1\nfor %%I in (\"%~dp0.\") do set \"MOD_DIR=%%~fI\"\nset \"REGISTER_DIR=%DOCS%\\Paradox Interactive\\Hearts of Iron IV\\mod\"\nset \"TARGET=%REGISTER_DIR%\\T3640_GEO_USA_MBT_M1A2_ABRAMS.mod\"\nif exist \"%TARGET%\" (\n  findstr /l /c:\"HIO4_MODEL_MANAGER_PROJECT=6d668b71-612d-41d0-81fb-46e2ade36400\" \"%TARGET%\" >nul\n  if errorlevel 1 exit /b 1\n)\nif not exist \"%REGISTER_DIR%\" mkdir \"%REGISTER_DIR%\"\n>\"%TARGET%\" (\n  echo version=\"1.0\"\n  echo # HIO4_MODEL_MANAGER_PROJECT=6d668b71-612d-41d0-81fb-46e2ade36400\n  echo name=\"M1A2 Hierarchy Test\"\n  echo tags={ \"Graphics\" \"Military\" }\n  echo supported_version=\"1.20.*\"\n  echo path=\"%MOD_DIR:\\=/%\"\n)\nexit /b %errorlevel%\n",
+  "uninstall": "@echo off\nchcp 65001 >nul\nsetlocal EnableExtensions DisableDelayedExpansion\nfor /f \"usebackq delims=\" %%I in (`powershell -NoProfile -Command \"[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new();[Environment]::GetFolderPath('MyDocuments')\"`) do set \"DOCS=%%I\"\nif not defined DOCS exit /b 1\nset \"TARGET=%DOCS%\\Paradox Interactive\\Hearts of Iron IV\\mod\\T3640_GEO_USA_MBT_M1A2_ABRAMS.mod\"\nif not exist \"%TARGET%\" exit /b 0\nfindstr /l /c:\"HIO4_MODEL_MANAGER_PROJECT=6d668b71-612d-41d0-81fb-46e2ade36400\" \"%TARGET%\" >nul\nif errorlevel 1 exit /b 1\ndel \"%TARGET%\"\nexit /b %errorlevel%\n",
+  "evidence": [
+    "mod",
+    "mod_usa_weapon_type_event_probe_v14",
+    "GEO5_CROSS_VISUAL_USA"
+  ],
+  "helicopter": {
+    "stem": "GEO_H3000_USA_H_ATK_helicopter_brigade_alt_1",
+    "equipment": "GEO_H3000_USA_H_ATK_helicopter_brigade_alt_1_equipment = {\n    archetype = helicopter_equipment\n    parent = helicopter_equipment_1\n    visual_level = 9400\n    variant_name = GEO_H3000_USA_H_ATK_helicopter_brigade_alt_1_variant_name\n    derived_variant_name = GEO_H3000_USA_H_ATK_helicopter_brigade_alt_1_variant_name\n    active = no\n    year = 1945\n    priority = -1\n    is_buildable = no\n    is_convertable = no\n    can_be_produced = { always = no }\n  }",
+    "effect": "create_equipment_variant = { name = \"\" type = GEO_H3000_USA_H_ATK_helicopter_brigade_alt_1_equipment allow_without_tech = yes model = \"GEO_H3000_USA_H_ATK_helicopter_brigade_alt_1_entity\" obsolete = no }",
+    "sprite": "helicopter_brigade"
+  }
+}

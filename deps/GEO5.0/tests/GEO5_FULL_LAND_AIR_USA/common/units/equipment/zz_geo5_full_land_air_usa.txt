@@ -1,0 +1,218 @@
+equipments = {
+GEO_P20001_USA_amphibious_mechanized_equipment_M1A2Probe_equipment = { archetype = amphibious_mechanized_equipment parent = amphibious_mechanized_equipment_1 
+ visual_level = 20001 variant_name = GEO_P20001_USA_amphibious_mechanized_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20001_USA_amphibious_mechanized_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20002_USA_anti_air_equipment_M1A2Probe_equipment = { archetype = anti_air_equipment parent = anti_air_equipment_1 
+ visual_level = 20002 variant_name = GEO_P20002_USA_anti_air_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20002_USA_anti_air_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20003_USA_anti_tank_equipment_M1A2Probe_equipment = { archetype = anti_tank_equipment parent = anti_tank_equipment_1 
+ visual_level = 20003 variant_name = GEO_P20003_USA_anti_tank_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20003_USA_anti_tank_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20004_USA_armored_car_equipment_M1A2Probe_equipment = { archetype = armored_car_equipment parent = armored_car_equipment_1 
+ visual_level = 20004 variant_name = GEO_P20004_USA_armored_car_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20004_USA_armored_car_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20005_USA_artillery_equipment_M1A2Probe_equipment = { archetype = artillery_equipment parent = artillery_equipment_1 
+ visual_level = 20005 variant_name = GEO_P20005_USA_artillery_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20005_USA_artillery_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20006_USA_rocket_artillery_equipment_M1A2Probe_equipment = { archetype = rocket_artillery_equipment parent = rocket_artillery_equipment_1 
+ visual_level = 20006 variant_name = GEO_P20006_USA_rocket_artillery_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20006_USA_rocket_artillery_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20007_USA_motorized_rocket_equipment_M1A2Probe_equipment = { archetype = motorized_rocket_equipment parent = motorized_rocket_equipment_1 
+ visual_level = 20007 variant_name = GEO_P20007_USA_motorized_rocket_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20007_USA_motorized_rocket_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20008_USA_super_heavy_artillery_equipment_M1A2Probe_equipment = { archetype = super_heavy_artillery_equipment parent = super_heavy_artillery_equipment_1 
+ visual_level = 20008 variant_name = GEO_P20008_USA_super_heavy_artillery_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20008_USA_super_heavy_artillery_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20009_USA_self_propelled_super_heavy_artillery_equipment_M1A2Probe_equipment = { archetype = self_propelled_super_heavy_artillery_equipment parent = self_propelled_super_heavy_artillery_equipment_1 
+ visual_level = 20009 variant_name = GEO_P20009_USA_self_propelled_super_heavy_artillery_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20009_USA_self_propelled_super_heavy_artillery_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20010_USA_ballistic_missile_equipment_M1A2Probe_equipment = { archetype = ballistic_missile_equipment parent = ballistic_missile_equipment_1 
+ visual_level = 20010 variant_name = GEO_P20010_USA_ballistic_missile_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20010_USA_ballistic_missile_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20011_USA_explosive_ammo_equipment_M1A2Probe_equipment = { archetype = explosive_ammo_equipment parent = explosive_ammo_equipment_1 
+ visual_level = 20011 variant_name = GEO_P20011_USA_explosive_ammo_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20011_USA_explosive_ammo_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20012_USA_guided_missile_equipment_M1A2Probe_equipment = { archetype = guided_missile_equipment parent = guided_missile_equipment_1 
+ visual_level = 20012 variant_name = GEO_P20012_USA_guided_missile_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20012_USA_guided_missile_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20013_USA_helicopter_equipment_M1A2Probe_equipment = { archetype = helicopter_equipment parent = helicopter_equipment_1 
+ visual_level = 20013 variant_name = GEO_P20013_USA_helicopter_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20013_USA_helicopter_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20014_USA_infantry_equipment_M1A2Probe_equipment = { archetype = infantry_equipment parent = infantry_equipment_0 
+ visual_level = 20014 variant_name = GEO_P20014_USA_infantry_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20014_USA_infantry_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20015_USA_strat_bomber_intercontinental_equipment_M1A2Probe_equipment = { archetype = strat_bomber_intercontinental_equipment parent = strat_bomber_intercontinental_equipment_1 
+ visual_level = 20015 variant_name = GEO_P20015_USA_strat_bomber_intercontinental_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20015_USA_strat_bomber_intercontinental_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20016_USA_mechanized_equipment_M1A2Probe_equipment = { archetype = mechanized_equipment parent = mechanized_equipment_1 
+ visual_level = 20016 variant_name = GEO_P20016_USA_mechanized_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20016_USA_mechanized_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20017_USA_mothership_equipment_M1A2Probe_equipment = { archetype = mothership_equipment parent = mothership_equipment_0 
+ visual_level = 20017 variant_name = GEO_P20017_USA_mothership_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20017_USA_mothership_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20018_USA_motorized_equipment_M1A2Probe_equipment = { archetype = motorized_equipment parent = motorized_equipment_0 
+ visual_level = 20018 variant_name = GEO_P20018_USA_motorized_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20018_USA_motorized_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20019_USA_motorbike_equipment_M1A2Probe_equipment = { archetype = motorbike_equipment parent = motorbike_equipment_1 
+ visual_level = 20019 variant_name = GEO_P20019_USA_motorbike_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20019_USA_motorbike_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20020_USA_nuclear_missile_equipment_M1A2Probe_equipment = { archetype = nuclear_missile_equipment parent = nuclear_missile_equipment_1 
+ visual_level = 20020 variant_name = GEO_P20020_USA_nuclear_missile_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20020_USA_nuclear_missile_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20021_USA_small_plane_airframe_M1A2Probe_equipment = { archetype = small_plane_airframe parent = small_plane_airframe_0 module_slots = inherit
+ visual_level = 20021 variant_name = GEO_P20021_USA_small_plane_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20021_USA_small_plane_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20022_USA_cv_small_plane_airframe_M1A2Probe_equipment = { archetype = cv_small_plane_airframe parent = cv_small_plane_airframe_0 module_slots = inherit
+ visual_level = 20022 variant_name = GEO_P20022_USA_cv_small_plane_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20022_USA_cv_small_plane_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20023_USA_medium_plane_airframe_M1A2Probe_equipment = { archetype = medium_plane_airframe parent = medium_plane_airframe_0 module_slots = inherit
+ visual_level = 20023 variant_name = GEO_P20023_USA_medium_plane_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20023_USA_medium_plane_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20024_USA_large_plane_airframe_M1A2Probe_equipment = { archetype = large_plane_airframe parent = large_plane_airframe_0 module_slots = inherit
+ visual_level = 20024 variant_name = GEO_P20024_USA_large_plane_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20024_USA_large_plane_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20025_USA_transport_plane_equipment_M1A2Probe_equipment = { archetype = transport_plane_equipment parent = transport_plane_equipment_1 
+ visual_level = 20025 variant_name = GEO_P20025_USA_transport_plane_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20025_USA_transport_plane_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20026_USA_railway_gun_equipment_M1A2Probe_equipment = { archetype = railway_gun_equipment parent = railway_gun_equipment_1 
+ visual_level = 20026 variant_name = GEO_P20026_USA_railway_gun_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20026_USA_railway_gun_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20027_USA_sam_missile_equipment_M1A2Probe_equipment = { archetype = sam_missile_equipment parent = sam_missile_equipment_1 
+ visual_level = 20027 variant_name = GEO_P20027_USA_sam_missile_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20027_USA_sam_missile_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20028_USA_armored_support_vehicle_M1A2Probe_equipment = { archetype = armored_support_vehicle parent = armored_support_vehicle_1 
+ visual_level = 20028 variant_name = GEO_P20028_USA_armored_support_vehicle_M1A2Probe_variant_name derived_variant_name = GEO_P20028_USA_armored_support_vehicle_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20029_USA_super_heavy_railway_gun_equipment_M1A2Probe_equipment = { archetype = super_heavy_railway_gun_equipment parent = super_heavy_railway_gun_equipment_1 
+ visual_level = 20029 variant_name = GEO_P20029_USA_super_heavy_railway_gun_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20029_USA_super_heavy_railway_gun_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20030_USA_support_equipment_M1A2Probe_equipment = { archetype = support_equipment parent = support_equipment_1 
+ visual_level = 20030 variant_name = GEO_P20030_USA_support_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20030_USA_support_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20031_USA_light_tank_chassis_M1A2Probe_equipment = { archetype = light_tank_chassis parent = light_tank_chassis_0 module_slots = inherit
+ visual_level = 20031 variant_name = GEO_P20031_USA_light_tank_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20031_USA_light_tank_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20032_USA_medium_tank_chassis_M1A2Probe_equipment = { archetype = medium_tank_chassis parent = medium_tank_chassis_0 module_slots = inherit
+ visual_level = 20032 variant_name = GEO_P20032_USA_medium_tank_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20032_USA_medium_tank_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20033_USA_heavy_tank_chassis_M1A2Probe_equipment = { archetype = heavy_tank_chassis parent = heavy_tank_chassis_0 module_slots = inherit
+ visual_level = 20033 variant_name = GEO_P20033_USA_heavy_tank_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20033_USA_heavy_tank_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20034_USA_modern_tank_chassis_M1A2Probe_equipment = { archetype = modern_tank_chassis parent = modern_tank_chassis_1 module_slots = inherit
+ visual_level = 20034 variant_name = GEO_P20034_USA_modern_tank_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20034_USA_modern_tank_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20035_USA_super_heavy_tank_chassis_M1A2Probe_equipment = { archetype = super_heavy_tank_chassis parent = super_heavy_tank_chassis_1 module_slots = inherit
+ visual_level = 20035 variant_name = GEO_P20035_USA_super_heavy_tank_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20035_USA_super_heavy_tank_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20036_USA_amphibious_tank_chassis_M1A2Probe_equipment = { archetype = amphibious_tank_chassis parent = amphibious_tank_chassis_1 module_slots = inherit
+ visual_level = 20036 variant_name = GEO_P20036_USA_amphibious_tank_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20036_USA_amphibious_tank_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20037_USA_land_cruiser_chassis_M1A2Probe_equipment = { archetype = land_cruiser_chassis parent = land_cruiser_chassis_1 module_slots = inherit
+ visual_level = 20037 variant_name = GEO_P20037_USA_land_cruiser_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20037_USA_land_cruiser_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20038_USA_train_equipment_M1A2Probe_equipment = { archetype = train_equipment parent = train_equipment_1 
+ visual_level = 20038 variant_name = GEO_P20038_USA_train_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20038_USA_train_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20039_USA_small_plane_cas_airframe_M1A2Probe_equipment = { archetype = small_plane_cas_airframe parent = small_plane_cas_airframe_0 module_slots = inherit
+ visual_level = 20039 variant_name = GEO_P20039_USA_small_plane_cas_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20039_USA_small_plane_cas_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20040_USA_cv_small_plane_cas_airframe_M1A2Probe_equipment = { archetype = cv_small_plane_cas_airframe parent = cv_small_plane_cas_airframe_0 module_slots = inherit
+ visual_level = 20040 variant_name = GEO_P20040_USA_cv_small_plane_cas_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20040_USA_cv_small_plane_cas_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20041_USA_small_plane_naval_bomber_airframe_M1A2Probe_equipment = { archetype = small_plane_naval_bomber_airframe parent = small_plane_naval_bomber_airframe_0 module_slots = inherit
+ visual_level = 20041 variant_name = GEO_P20041_USA_small_plane_naval_bomber_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20041_USA_small_plane_naval_bomber_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20042_USA_cv_small_plane_naval_bomber_airframe_M1A2Probe_equipment = { archetype = cv_small_plane_naval_bomber_airframe parent = cv_small_plane_naval_bomber_airframe_0 module_slots = inherit
+ visual_level = 20042 variant_name = GEO_P20042_USA_cv_small_plane_naval_bomber_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20042_USA_cv_small_plane_naval_bomber_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20043_USA_small_plane_suicide_airframe_M1A2Probe_equipment = { archetype = small_plane_suicide_airframe parent = small_plane_suicide_airframe_0 module_slots = inherit
+ visual_level = 20043 variant_name = GEO_P20043_USA_small_plane_suicide_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20043_USA_small_plane_suicide_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20044_USA_cv_small_plane_suicide_airframe_M1A2Probe_equipment = { archetype = cv_small_plane_suicide_airframe parent = cv_small_plane_suicide_airframe_0 module_slots = inherit
+ visual_level = 20044 variant_name = GEO_P20044_USA_cv_small_plane_suicide_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20044_USA_cv_small_plane_suicide_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20045_USA_medium_plane_fighter_airframe_M1A2Probe_equipment = { archetype = medium_plane_fighter_airframe parent = medium_plane_fighter_airframe_0 module_slots = inherit
+ visual_level = 20045 variant_name = GEO_P20045_USA_medium_plane_fighter_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20045_USA_medium_plane_fighter_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20046_USA_medium_plane_scout_plane_airframe_M1A2Probe_equipment = { archetype = medium_plane_scout_plane_airframe parent = medium_plane_scout_plane_airframe_0 module_slots = inherit
+ visual_level = 20046 variant_name = GEO_P20046_USA_medium_plane_scout_plane_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20046_USA_medium_plane_scout_plane_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20047_USA_large_plane_maritime_patrol_plane_airframe_M1A2Probe_equipment = { archetype = large_plane_maritime_patrol_plane_airframe parent = large_plane_maritime_patrol_plane_airframe_0 module_slots = inherit
+ visual_level = 20047 variant_name = GEO_P20047_USA_large_plane_maritime_patrol_plane_airframe_M1A2Probe_variant_name derived_variant_name = GEO_P20047_USA_large_plane_maritime_patrol_plane_airframe_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20048_USA_jet_fighter_equipment_M1A2Probe_equipment = { archetype = jet_fighter_equipment parent = jet_fighter_equipment_1 module_slots = inherit
+ visual_level = 20048 variant_name = GEO_P20048_USA_jet_fighter_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20048_USA_jet_fighter_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20049_USA_rocket_interceptor_equipment_M1A2Probe_equipment = { archetype = rocket_interceptor_equipment parent = rocket_interceptor_equipment_1 
+ visual_level = 20049 variant_name = GEO_P20049_USA_rocket_interceptor_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20049_USA_rocket_interceptor_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20050_USA_jet_tac_bomber_equipment_M1A2Probe_equipment = { archetype = jet_tac_bomber_equipment parent = jet_tac_bomber_equipment_1 
+ visual_level = 20050 variant_name = GEO_P20050_USA_jet_tac_bomber_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20050_USA_jet_tac_bomber_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20051_USA_jet_strat_bomber_equipment_M1A2Probe_equipment = { archetype = jet_strat_bomber_equipment parent = jet_strat_bomber_equipment_1 
+ visual_level = 20051 variant_name = GEO_P20051_USA_jet_strat_bomber_equipment_M1A2Probe_variant_name derived_variant_name = GEO_P20051_USA_jet_strat_bomber_equipment_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20052_USA_light_tank_aa_chassis_M1A2Probe_equipment = { archetype = light_tank_aa_chassis parent = light_tank_aa_chassis_0 module_slots = inherit
+ visual_level = 20052 variant_name = GEO_P20052_USA_light_tank_aa_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20052_USA_light_tank_aa_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20053_USA_light_tank_artillery_chassis_M1A2Probe_equipment = { archetype = light_tank_artillery_chassis parent = light_tank_artillery_chassis_0 module_slots = inherit
+ visual_level = 20053 variant_name = GEO_P20053_USA_light_tank_artillery_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20053_USA_light_tank_artillery_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20054_USA_light_tank_destroyer_chassis_M1A2Probe_equipment = { archetype = light_tank_destroyer_chassis parent = light_tank_destroyer_chassis_0 module_slots = inherit
+ visual_level = 20054 variant_name = GEO_P20054_USA_light_tank_destroyer_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20054_USA_light_tank_destroyer_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20055_USA_light_tank_amphibious_chassis_M1A2Probe_equipment = { archetype = light_tank_amphibious_chassis parent = light_tank_amphibious_chassis_0 module_slots = inherit
+ visual_level = 20055 variant_name = GEO_P20055_USA_light_tank_amphibious_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20055_USA_light_tank_amphibious_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20056_USA_light_tank_flame_chassis_M1A2Probe_equipment = { archetype = light_tank_flame_chassis parent = light_tank_flame_chassis_0 module_slots = inherit
+ visual_level = 20056 variant_name = GEO_P20056_USA_light_tank_flame_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20056_USA_light_tank_flame_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20057_USA_medium_tank_aa_chassis_M1A2Probe_equipment = { archetype = medium_tank_aa_chassis parent = medium_tank_aa_chassis_0 module_slots = inherit
+ visual_level = 20057 variant_name = GEO_P20057_USA_medium_tank_aa_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20057_USA_medium_tank_aa_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20058_USA_medium_tank_artillery_chassis_M1A2Probe_equipment = { archetype = medium_tank_artillery_chassis parent = medium_tank_artillery_chassis_0 module_slots = inherit
+ visual_level = 20058 variant_name = GEO_P20058_USA_medium_tank_artillery_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20058_USA_medium_tank_artillery_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20059_USA_medium_tank_destroyer_chassis_M1A2Probe_equipment = { archetype = medium_tank_destroyer_chassis parent = medium_tank_destroyer_chassis_0 module_slots = inherit
+ visual_level = 20059 variant_name = GEO_P20059_USA_medium_tank_destroyer_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20059_USA_medium_tank_destroyer_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20060_USA_medium_tank_amphibious_chassis_M1A2Probe_equipment = { archetype = medium_tank_amphibious_chassis parent = medium_tank_amphibious_chassis_0 module_slots = inherit
+ visual_level = 20060 variant_name = GEO_P20060_USA_medium_tank_amphibious_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20060_USA_medium_tank_amphibious_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20061_USA_medium_tank_flame_chassis_M1A2Probe_equipment = { archetype = medium_tank_flame_chassis parent = medium_tank_flame_chassis_0 module_slots = inherit
+ visual_level = 20061 variant_name = GEO_P20061_USA_medium_tank_flame_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20061_USA_medium_tank_flame_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20062_USA_heavy_tank_aa_chassis_M1A2Probe_equipment = { archetype = heavy_tank_aa_chassis parent = heavy_tank_aa_chassis_0 module_slots = inherit
+ visual_level = 20062 variant_name = GEO_P20062_USA_heavy_tank_aa_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20062_USA_heavy_tank_aa_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20063_USA_heavy_tank_artillery_chassis_M1A2Probe_equipment = { archetype = heavy_tank_artillery_chassis parent = heavy_tank_artillery_chassis_0 module_slots = inherit
+ visual_level = 20063 variant_name = GEO_P20063_USA_heavy_tank_artillery_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20063_USA_heavy_tank_artillery_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20064_USA_heavy_tank_destroyer_chassis_M1A2Probe_equipment = { archetype = heavy_tank_destroyer_chassis parent = heavy_tank_destroyer_chassis_0 module_slots = inherit
+ visual_level = 20064 variant_name = GEO_P20064_USA_heavy_tank_destroyer_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20064_USA_heavy_tank_destroyer_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20065_USA_heavy_tank_amphibious_chassis_M1A2Probe_equipment = { archetype = heavy_tank_amphibious_chassis parent = heavy_tank_amphibious_chassis_0 module_slots = inherit
+ visual_level = 20065 variant_name = GEO_P20065_USA_heavy_tank_amphibious_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20065_USA_heavy_tank_amphibious_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20066_USA_heavy_tank_flame_chassis_M1A2Probe_equipment = { archetype = heavy_tank_flame_chassis parent = heavy_tank_flame_chassis_0 module_slots = inherit
+ visual_level = 20066 variant_name = GEO_P20066_USA_heavy_tank_flame_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20066_USA_heavy_tank_flame_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20067_USA_super_heavy_tank_aa_chassis_M1A2Probe_equipment = { archetype = super_heavy_tank_aa_chassis parent = super_heavy_tank_aa_chassis_1 module_slots = inherit
+ visual_level = 20067 variant_name = GEO_P20067_USA_super_heavy_tank_aa_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20067_USA_super_heavy_tank_aa_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20068_USA_super_heavy_tank_artillery_chassis_M1A2Probe_equipment = { archetype = super_heavy_tank_artillery_chassis parent = super_heavy_tank_artillery_chassis_1 module_slots = inherit
+ visual_level = 20068 variant_name = GEO_P20068_USA_super_heavy_tank_artillery_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20068_USA_super_heavy_tank_artillery_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20069_USA_super_heavy_tank_destroyer_chassis_M1A2Probe_equipment = { archetype = super_heavy_tank_destroyer_chassis parent = super_heavy_tank_destroyer_chassis_1 module_slots = inherit
+ visual_level = 20069 variant_name = GEO_P20069_USA_super_heavy_tank_destroyer_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20069_USA_super_heavy_tank_destroyer_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20070_USA_modern_tank_aa_chassis_M1A2Probe_equipment = { archetype = modern_tank_aa_chassis parent = modern_tank_aa_chassis_1 module_slots = inherit
+ visual_level = 20070 variant_name = GEO_P20070_USA_modern_tank_aa_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20070_USA_modern_tank_aa_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20071_USA_modern_tank_artillery_chassis_M1A2Probe_equipment = { archetype = modern_tank_artillery_chassis parent = modern_tank_artillery_chassis_1 module_slots = inherit
+ visual_level = 20071 variant_name = GEO_P20071_USA_modern_tank_artillery_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20071_USA_modern_tank_artillery_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+GEO_P20072_USA_modern_tank_destroyer_chassis_M1A2Probe_equipment = { archetype = modern_tank_destroyer_chassis parent = modern_tank_destroyer_chassis_1 module_slots = inherit
+ visual_level = 20072 variant_name = GEO_P20072_USA_modern_tank_destroyer_chassis_M1A2Probe_variant_name derived_variant_name = GEO_P20072_USA_modern_tank_destroyer_chassis_M1A2Probe_variant_name
+ active = no year = 1945 priority = -1 is_buildable = no is_convertable = no can_be_produced = { always = no } }
+}
