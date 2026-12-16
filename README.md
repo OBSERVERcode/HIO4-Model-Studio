@@ -1,6 +1,6 @@
-# HIO4 Studio 4.4.0
+# HIO4-Model Studio 4.4.0
 
-[Download 4.4 for Windows x64](https://github.com/OBSERVERcode/HIO4-Studio/releases/tag/v4.4.0) · [简体中文](README.zh-CN.md)
+[Download 4.4 for Windows x64](https://github.com/OBSERVERcode/HIO4-Model-Studio/releases/tag/v4.4.0) · [简体中文](README.zh-CN.md)
 
 **English is the default.** Choose **Settings → Interface language → 简体中文** to switch without changing saved names or the localization files generated for the game.
 
@@ -10,7 +10,7 @@ The separate **UTT-Named-Models-1.2.5.zip** is for players. Studio is optional. 
 
 The patch targets HOI4 1.20.x. It includes generated script overrides, localization and a cover. Previews and in-game assets depend on local installations. Rebuild after a host update. The 188 gameplay files match the tested E Bind All – Year Defaults baseline. Some derived roles can show a second appearance for their own year. This build retains shared access across years and the default for the current year.
 
-## HIO4 Studio
+## HIO4-Model Studio
 
 [Catalog rules and AI review](Catalog-rules.en.md)
 
@@ -22,7 +22,7 @@ A Windows model manager for Hearts of Iron IV mods. Browse by country, year and 
 
 ## Open the catalog
 
-1. Download **HIO4-Studio-4.4.0-win-x64.zip** from Releases. GitHub’s **Code → Download ZIP** contains the source tree for developers.
+1. Download **HIO4-Model-Studio-4.4.0-win-x64.zip** from Releases. GitHub’s **Code → Download ZIP** contains the source tree for developers.
 2. Extract the entire archive into a writable folder and double-click `Start.cmd`. Electron and Python are bundled.
 3. On first launch the app creates **UTT · Model Catalog**. Browsing, searching and exporting work offline without the game. The interface language can be switched independently of saved Chinese and English names.
 

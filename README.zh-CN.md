@@ -1,6 +1,6 @@
-# HIO4 Studio 4.4.0
+# HIO4-Model Studio 4.4.0
 
-[下载 Windows x64 版](https://github.com/OBSERVERcode/HIO4-Studio/releases/tag/v4.4.0) · [English](README.md)
+[下载 Windows x64 版](https://github.com/OBSERVERcode/HIO4-Model-Studio/releases/tag/v4.4.0) · [English](README.md)
 
 首次启动默认英文。进入 **Settings → Interface language → 简体中文** 即可切换，选择会保存在本机，不会改写项目的双语名称和游戏本地化。
 
@@ -10,7 +10,7 @@
 
 适配 HOI4 1.20.x。补丁包含生成的覆盖脚本、本地化与封面，模型和图标由本机游戏与宿主提供。宿主更新后建议重新构建。188 个游戏文件与实测的 E Bind All – Year Defaults 基准版一致。为保留跨年代共享与当年默认，部分派生装备在对应年份可能出现重复外观。
 
-## HIO4 Studio
+## HIO4-Model Studio
 
 [全目录整理规则与 AI 辅助边界](Catalog-rules.md)
 
@@ -22,7 +22,7 @@
 
 ## 第一次打开
 
-1. 在 Releases 获取 **HIO4-Studio-4.4.0-win-x64.zip**。普通的 GitHub **Code → Download ZIP** 提供开发源码。
+1. 在 Releases 获取 **HIO4-Model-Studio-4.4.0-win-x64.zip**。普通的 GitHub **Code → Download ZIP** 提供开发源码。
 2. 将整个压缩包解压到可写的本地目录，双击 `启动软件.cmd` 或 `Start.cmd`。包内已有 Electron 和 Python。
 3. 首次启动会自动建立 **UTT · Model Catalog** 项目。无需安装游戏即可查看分类、搜索并导出报表。切换界面语言后，项目内已填写的中英文名称仍会保留。
 

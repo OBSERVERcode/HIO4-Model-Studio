@@ -8,7 +8,7 @@ import { startServer } from '../server/index.mjs';
 let server;
 let window;
 let uiLanguage = 'en';
-app.setName('HIO4 Studio 4.4');
+app.setName('HIO4-Model Studio 4.4');
 app.setPath('userData', resolve(process.env.HIO4_STUDIO_DATA || resolve(import.meta.dirname, '../data'), 'electron_profile'));
 const languageFile = join(app.getPath('userData'), 'ui-language.txt');
 if (!app.requestSingleInstanceLock()) app.quit();
@@ -22,7 +22,7 @@ else {
     server = await startServer(0);
     const origin = `http://127.0.0.1:${server.address().port}`;
     window = new BrowserWindow({
-      title: 'HIO4 Studio 4.4', width: 1440, height: 960,
+      title: 'HIO4-Model Studio 4.4', width: 1440, height: 960,
       minWidth: 900, minHeight: 640, show: false, autoHideMenuBar: true,
       backgroundColor: '#f5f5f5',
       titleBarStyle: 'hidden',

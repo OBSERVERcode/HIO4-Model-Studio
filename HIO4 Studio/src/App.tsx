@@ -322,7 +322,7 @@ export default function App({ mode, onMode }: { mode: string; onMode: (value: st
   }
 
   return <div className="shell">
-    <div className="window-titlebar"><Button appearance="subtle" icon={<Navigation24Regular />} aria-label={leftOpen ? t("隐藏侧边栏") : t("显示侧边栏")} aria-expanded={leftOpen} onClick={() => setLeftOpen(!leftOpen)} /><span>HIO4 Studio 4.4</span></div>
+    <div className="window-titlebar"><Button appearance="subtle" icon={<Navigation24Regular />} aria-label={leftOpen ? t("隐藏侧边栏") : t("显示侧边栏")} aria-expanded={leftOpen} onClick={() => setLeftOpen(!leftOpen)} /><span>HIO4-Model Studio 4.4</span></div>
     {stage && overwriteStage===stage && <Dialog open modalType="alert" onOpenChange={(_,d)=>{if(!d.open)setOverwriteStage(null);}}>
       <DialogSurface><DialogBody>
         <DialogTitle>{t('确认覆盖现有 Mod？')}</DialogTitle>
