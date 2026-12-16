@@ -25,7 +25,7 @@ def export(destination):
         rows=json.loads((target/'mapping/model_import.json').read_text('utf8'))['registrations']
         for key,digest in manifest['files'].items():
             f=Path(key)
-            if f.parts[0] not in ('gfx','common','interface','localisation','descriptor.mod','thumbnail.png'):continue
+            if f.parts[0] not in ('gfx','common','interface','localisation','descriptor.mod','thumbnail.png') and f.parts[:2] != ('workshop','images'):continue
             if f.is_absolute() or '..' in f.parts or f.suffix not in ('.txt','.gfx','.asset','.yml','.mod','.png','.jpg','.md'):
                 raise ValueError(key)
             source=target/f

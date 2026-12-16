@@ -176,3 +176,11 @@ To update an existing item, sign in to Steam, configure the game path, save your
 Workshop descriptions use Steam BBCode. UTF-8 .bbcode, .txt and .md files are submitted as written. Open the editor for a live preview, apply your edits and save publishing settings. Remote media and embeds are placeholders.
 
 Select an output parent to publish into a “Mod name vVersion” subfolder. Existing projects keep their previous target until reconfigured. The UTT named patch preserves clone overrides and checks staged entity and mesh definitions against the preview graph. See mapping/visual_check.json. This does not simulate rendering, saves or other mods.
+
+## UTT Workshop screenshots
+
+<a href="HIO4%20Studio/samples/workshop/001-1990-M1A2.jpg"><img width="320" alt="1990-M1A2" src="HIO4%20Studio/samples/workshop/001-1990-M1A2.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/002-1980-M1.jpg"><img width="320" alt="1980-M1" src="HIO4%20Studio/samples/workshop/002-1980-M1.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/003-1990-M109A6.jpg"><img width="320" alt="1990-M109A6" src="HIO4%20Studio/samples/workshop/003-1990-M109A6.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/004-1990-F16C.jpg"><img width="320" alt="1990-F16C" src="HIO4%20Studio/samples/workshop/004-1990-F16C.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/005-1980-F16.jpg"><img width="320" alt="1980-F16" src="HIO4%20Studio/samples/workshop/005-1980-F16.jpg"></a>

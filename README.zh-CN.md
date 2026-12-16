@@ -191,3 +191,11 @@ UTT 的 E 链路按国家和装备族统一处理。科技解锁主装备与辅�
 创意工坊介绍默认使用 BBCode。可导入 UTF-8 的 .bbcode、.txt 或 .md 文件，按原文提交。打开编辑器可实时预览，点击应用后还需保存发布设置。外部图片与嵌入内容仅作占位。
 
 选择 Mod 输出父目录后，发布到“Mod 名称 v版本号”子目录。无效文件名字符换成短横线。既有项目未重新选路径时沿用原目标。UTT 具名补丁会保留带网格等覆盖项的 clone，使用预览解析器校验暂存包的实体和网格声明，在 mapping/visual_check.json 中列出核对结果。此检查不模拟游戏渲染、存档或其他 Mod 的覆盖。
+
+## UTT 创意工坊实机截图
+
+<a href="HIO4%20Studio/samples/workshop/001-1990-M1A2.jpg"><img width="320" alt="1990-M1A2" src="HIO4%20Studio/samples/workshop/001-1990-M1A2.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/002-1980-M1.jpg"><img width="320" alt="1980-M1" src="HIO4%20Studio/samples/workshop/002-1980-M1.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/003-1990-M109A6.jpg"><img width="320" alt="1990-M109A6" src="HIO4%20Studio/samples/workshop/003-1990-M109A6.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/004-1990-F16C.jpg"><img width="320" alt="1990-F16C" src="HIO4%20Studio/samples/workshop/004-1990-F16C.jpg"></a>
+<a href="HIO4%20Studio/samples/workshop/005-1980-F16.jpg"><img width="320" alt="1980-F16" src="HIO4%20Studio/samples/workshop/005-1980-F16.jpg"></a>

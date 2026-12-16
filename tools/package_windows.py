@@ -43,6 +43,9 @@ for path,meta in lock['packages'].items():
         if f.is_file() and f.stem.lower() in ('license','licence','notice','copyright','license-mit'):
             notices.append(f.read_text('utf-8-sig',errors='replace'))
 (out/'THIRD-PARTY-NOTICES.txt').write_text('\n'.join(notices),'utf-8')
+for doc in ['routes.md','routes.zh-CN.md','images/planned.png','images/publish.png','images/roles.png','images/source-tree.png']:
+    (out/'docs'/doc).parent.mkdir(parents=True,exist_ok=True)
+    shutil.copy2(root/'docs'/doc,out/'docs'/doc)
 zip_path = out.with_name(out.name+'.zip')
 with zipfile.ZipFile(zip_path,'x',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
     for f in sorted(out.rglob('*')):
