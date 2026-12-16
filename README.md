@@ -4,6 +4,30 @@
 
 **English is the default.** Choose **Settings → Interface language → 简体中文** to switch without changing saved names or the localization files generated for the game.
 
+## From a catalog entry to a game model
+
+[Model routes, named icons and test localization keys](docs/routes.md) · [中文链路说明](docs/routes.zh-CN.md)
+
+Studio opens the editable UTT project with 963 model records and 870 icon records. The project is catalog data. It requires a local UTT installation for previews. Future Studio releases will ship the software and catalog only. The optional patch below remains available with 4.4.0.
+
+### 1. Find a model and trace its source
+
+The Equipment Roles page shows level I, the equipment category. The library expands II (equipment group) → III (role) → IV (series) → V (family). Individual appearances sit below V. The selected US M109 shows its 3D preview, equipment icon and 1965 assignment. The source tree on the right traces the equipment, entity, mesh and original DDS. Click a file name to copy its path.
+
+![US M109, equipment icon, series and family with source references](docs/images/source-tree.png)
+
+### 2. Check the planned patch
+
+For the same entry, blue indicates a host reference, green an addition and orange an override. Follow the year default to the visual level, generated alias, clone source and production sprite. The plan reflects the saved project. Check final line numbers after staging.
+
+![Proposed M109 technology, model and icon bindings](docs/images/planned.png)
+
+### 3. Inspect the host and export reports
+
+![Game roles under UTTNH 3.0 with level I in the sidebar](docs/images/roles.png)
+
+![Build and Publish with separate classification and route exports](docs/images/publish.png)
+
 ## UTT patch 1.2.5
 
 The separate **UTT-Named-Models-1.2.5.zip** is for players. Studio is optional. Extract the folder and the adjacent .mod file together into your Documents/Paradox Interactive/Hearts of Iron IV/mod directory. Enable [Ultimate Tech Tree: New Horizons 3.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3413890094) first and load the patch after it. Use a new game. Disable older versions of the same patch.

@@ -4,6 +4,30 @@
 
 首次启动默认英文。进入 **Settings → Interface language → 简体中文** 即可切换，选择会保存在本机，不会改写项目的双语名称和游戏本地化。
 
+## 从模型分类查到游戏里的绑定
+
+[模型导入、图标具名和 test 本地化对照](docs/routes.zh-CN.md) · [English guide](docs/routes.md)
+
+软件打开后载入可编辑的 UTT 项目，包含 963 条模型记录和 870 条图标记录。预览需要本机安装 UTT。今后发布只包含软件和项目。本次 4.4.0 已发布的独立补丁附件继续保留。
+
+### 1. 选中带图标的模型，核对来源
+
+I 级装备大类见下方装备定位页左栏。模型库从 II 级装备组展开到 III 级具体定位、IV 级系列和 V 级家族，家族下面是具体外观。示例选中美国 M109，上方显示 3D 预览、装备图标和 1965 年绑定。右侧来源树可追溯装备定义、实体、网格和原始 DDS，点击文件名可复制路径。
+
+![美国 M109 的图标、系列、家族和来源树](docs/images/source-tree.png)
+
+### 2. 检查同一条目的导入计划
+
+蓝色表示引用，绿色表示新增，橙色表示覆盖。从年代默认项向下查看视觉等级、生成的别名、clone 来源和生产图标。计划按已保存项目计算，最终行号以暂存输出为准。
+
+![右侧计划树展示科技、模型与图标绑定](docs/images/planned.png)
+
+### 3. 核对宿主并导出报表
+
+![装备定位页左侧的 I 级分类与 UTTNH 3.0 宿主选项](docs/images/roles.png)
+
+![构建与发布页的分类表和链路表导出入口](docs/images/publish.png)
+
 ## UTT 补丁 1.2.5
 
 只玩游戏可单独下载 **UTT-Named-Models-1.2.5.zip**。把压缩包里的文件夹和同名 .mod 文件一起解压到文档目录下的 Paradox Interactive/Hearts of Iron IV/mod。先启用 [Ultimate Tech Tree: New Horizons 3.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3413890094)，再加载本补丁，关闭同类旧版补丁并开新局。
