@@ -72,6 +72,9 @@ def export_xlsx(state: dict, path: Path) -> None:
     for title, key in SHEETS.items():
         if key == "project":
             row = copy.deepcopy(state["project"])
+            # Gallery paths belong to the local publishing workspace.
+            if isinstance(row.get("workshop"), dict):
+                row["workshop"].pop("gallery", None)
             row["export_revision"] = row["revision"]
             tabs[title] = [row]
         else:
@@ -252,6 +255,10 @@ def preview_import(current: dict, path: Path) -> tuple[dict, dict]:
         if collection == "project":
             for key, value in info.items():
                 if key not in ("export_revision", "revision"):
+                    if key == "workshop" and isinstance(value, dict) and "gallery" not in value:
+                        original = current["project"].get("workshop") or {}
+                        if "gallery" in original:
+                            value["gallery"] = copy.deepcopy(original["gallery"])
                     draft["project"][key] = value
             continue
         id_field = IDS[collection]
